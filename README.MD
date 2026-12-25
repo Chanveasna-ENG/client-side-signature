@@ -32,7 +32,7 @@ A lightweight, 100% client-side web application to convert photos of signatures 
 
 ## 🚀 Usage
 
-1.  Open the [Static Webpage](https://signature.evilsna.me/).
+1.  Open the [Static Webpage](https://signature.veasnaec.com/).
 2.  Upload a JPG or PNG of your signature.
 3.  (Optional) Check **"Remove Shadows"** if your photo has dark corners or uneven light.
 4.  Adjust **Sensitivity** to clear the background and **Boldness** to make the ink solid.
